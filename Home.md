@@ -4,6 +4,7 @@ Welcome to the memo wiki!
 * 別のファイルをマウントする方法。
 　mount
 
+* [Tool](https://support.hdfgroup.org/products/hdf5_tools/#all)
 * hdfファイルの中身を見る
 　h5dump
 
