@@ -8,5 +8,7 @@ Welcome to the memo wiki!
 * hdfファイルの中身を見る
 　h5dump
 
-* 削除したgroupを消す。
+* 削除したデータを、実際にファイルから消して、サイズを減らす。
 　h5repack
+* データ・グループを別のhdfファイルにコピーする。
+　h5copy
