@@ -3,3 +3,9 @@ Welcome to the memo wiki!
 # hdf5
 * 別のファイルをマウントする方法。
 　mount
+
+* hdfファイルの中身を見る
+　h5dump
+
+* 削除したgroupを消す。
+　h5repack
